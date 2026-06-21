@@ -5,7 +5,7 @@ function Hero() {
         <section id='hero' className='hero'>
             <div className='hero-container'>
                 <div className="hero_content">
-                    <p className="hero_greeting">Hello, I am CodeOne</p>
+                    <p className="hero_greeting">Hello, I am Emmanuel Daniel</p>
                     <h1 className="hero_name"></h1>
                     <p className="hero_title"></p>
                     <p className="hero_bio"></p>
